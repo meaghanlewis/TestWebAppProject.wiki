@@ -1,1 +1,0 @@
-This wiki explains how the UI works.
